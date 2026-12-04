@@ -9,7 +9,7 @@ This repository hosts the public download page and privacy policy for
 | Privacy policy | https://Lenaann-2005.github.io/geostamp-camera/privacy-policy.html |
 | Direct APK link | https://github.com/Lenaann-2005/geostamp-camera/releases/latest/download/GeoStampCamera-1.0.0.apk |
 | Support / privacy contact | https://github.com/Lenaann-2005/geostamp-camera/issues |
-| APK SHA-256 | `5DFA8F35CF92B7EA2C61646C70FB3C1ED123B5E99709F90760A89F8C3091A151` |
+| APK SHA-256 | `4D41FE5D5EE22F8B4104E706B6D33A07B71A92DB55344D727023F2D937B32B6C` |
 
 The APK is signed by the GeoStamp Camera release key and is distributed outside
 Google Play. Android 7.0+ is supported on 32-bit and 64-bit devices.
